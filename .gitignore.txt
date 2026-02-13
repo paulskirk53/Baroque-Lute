@@ -2,6 +2,7 @@
 .obsidian/
 *.obsidian/
 *.obsidian.json
+.obsidian/workspace.json
 
 # Temporary and backup files
 *.md~

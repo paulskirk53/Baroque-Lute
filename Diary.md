@@ -25,5 +25,6 @@ Cut out 6 & 11 on Bandsaw. planing to pencil outline
 
 **Feb 2026**
 Started to pick things up again - looking at the fit of rib 1 on both sides. Installed a bright LCD panel above worktop. Very useful.
+Next steps: Check the rib fitting, remove nose block and wax the mould ready for gluing.
 
 

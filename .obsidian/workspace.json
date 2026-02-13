@@ -39,12 +39,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Diary.md",
+                "file": "The Planing desk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Diary"
+              "title": "The Planing desk"
             }
           }
         ],
@@ -121,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Diary.md",
+                "file": "The Planing desk.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -131,7 +131,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Diary"
+              "title": "Backlinks for The Planing desk"
             }
           },
           {
@@ -192,16 +192,16 @@
   },
   "active": "02d02976d6fd3f48",
   "lastOpenFiles": [
-    "Cutting the ribs to size.md",
     "Todo lists/Todo List.md",
     "Intro and index/Introduction.md",
+    "Assets/Mould with 2 ribs April 2024.jpg",
+    "Assets/Lute Plans DVE.jpg",
+    "Diary.md",
+    "Cutting the ribs to size.md",
     "Bending the Ribs/Bending the second rib.md",
     "Bending the Ribs/Bending the first rib.md",
     "Assets/IMG_20240430_205403.jpg",
     "Resources.md",
-    "Diary.md",
-    "Assets/Lute Plans DVE.jpg",
-    "Assets/Mould with 2 ribs April 2024.jpg",
     "Assets/Rib 3 saw marks.jpg",
     "Assets/Rib 3 markout.jpg",
     "Assets/Rib with template 1.jpg",
