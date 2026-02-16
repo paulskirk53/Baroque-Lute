@@ -10,7 +10,7 @@ Todo
 **15-2-2026**
 I used the planing desk to adjust both edges of rib 2. The interface between 1 and 2 looks good.
 **Next steps**
-try re bending rib 7 and see if the gaps close... otherwise new rib req'd - but checking the template, it's the same shape as the wooden rib
+try re bending rib 7 and see if the gaps close... otherwise new rib req'd - but checking the template, it's the same shape as the wooden rib, so a new shape would be required at the non neck end.
 
 
 
