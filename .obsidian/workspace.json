@@ -39,16 +39,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Planing desk.md",
+                "file": "Todo lists/Todo List.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Planing desk"
+              "title": "Todo List"
+            }
+          },
+          {
+            "id": "4618dfc7f868abf5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rib Fitting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rib Fitting"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -121,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "The Planing desk.md",
+                "file": "Rib Fitting.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -131,7 +145,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for The Planing desk"
+              "title": "Backlinks for Rib Fitting"
             }
           },
           {
@@ -181,6 +195,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "recent-notes:Recent notes": false,
       "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -190,10 +205,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "02d02976d6fd3f48",
+  "active": "bdfd68d196c1af50",
   "lastOpenFiles": [
     "Todo lists/Todo List.md",
+    "Rib Fitting.md",
     "Intro and index/Introduction.md",
+    "The Planing desk.md",
     "Assets/Mould with 2 ribs April 2024.jpg",
     "Assets/Lute Plans DVE.jpg",
     "Diary.md",
@@ -205,7 +222,6 @@
     "Assets/Rib 3 saw marks.jpg",
     "Assets/Rib 3 markout.jpg",
     "Assets/Rib with template 1.jpg",
-    "The Planing desk.md",
     "Scraping the ribs to thickness.md",
     "Preparation of Pearl Glue.md",
     "Gluing the ribs.md",
